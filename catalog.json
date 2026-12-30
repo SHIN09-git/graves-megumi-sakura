@@ -1,0 +1,26 @@
+{
+  "snapshotId": "v012-1b9bc0896cd6d8-1",
+  "items": [
+    {
+      "id": "graves-megumi-sakura",
+      "title": "格瑞姆 × 加藤惠 · 樱花花束 | Megumi Kato for Graves",
+      "availability": "available",
+      "isNsfw": false,
+      "hero": "graves",
+      "contentType": "skins",
+      "author": "SHIN09-git",
+      "tags": [
+        "Megumi Kato",
+        "Saekano",
+        "加藤惠",
+        "加藤恵",
+        "格瑞姆",
+        "Japanese voice",
+        "樱花花束",
+        "Sakura"
+      ],
+      "updatedAt": "2026-12-30T06:03:14Z",
+      "detailUrl": "./mods/megumi.json"
+    }
+  ]
+}

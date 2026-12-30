@@ -1,0 +1,24 @@
+{
+  "format": "dmm-source",
+  "protocolVersion": "1.0",
+  "sourceId": "shin09-graves-megumi-sakura",
+  "name": "加藤惠 · 樱花花束 | Megumi Kato for Graves",
+  "description": "换弹时，手里的樱花会开。格瑞姆专用皮肤，含日语语音、单人选人画面、樱坂背景、花束武器和技能特效。 Japanese voice · Solo hero select · Sakura VFX",
+  "gameId": "deadlock",
+  "homepageUrl": "https://shin09-git.github.io/graves-megumi-sakura/",
+  "catalog": {
+    "kind": "static",
+    "indexUrl": "./catalog.json"
+  },
+  "networkOrigins": {
+    "api": [
+      "https://shin09-git.github.io"
+    ],
+    "downloads": [
+      "https://shin09-git.github.io"
+    ],
+    "media": [
+      "https://shin09-git.github.io"
+    ]
+  }
+}

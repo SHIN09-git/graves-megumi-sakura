@@ -1,0 +1,49 @@
+{
+  "id": "graves-megumi-sakura",
+  "title": "格瑞姆 × 加藤惠 · 樱花花束 | Megumi Kato for Graves",
+  "availability": "available",
+  "isNsfw": false,
+  "hero": "graves",
+  "contentType": "skins",
+  "author": "SHIN09-git",
+  "tags": [
+    "Megumi Kato",
+    "Saekano",
+    "加藤惠",
+    "加藤恵",
+    "格瑞姆",
+    "Japanese voice",
+    "樱花花束",
+    "Sakura"
+  ],
+  "updatedAt": "2026-12-30T06:03:14Z",
+  "description": "换弹时，手里的樱花会开。格瑞姆专用皮肤，含日语语音、单人选人画面、樱坂背景、花束武器和技能特效。\n\n单人版只改变选人画面，对局中仍可召唤伦也。整合包只含一个 VPK。安装前请先停用旧版格瑞姆皮肤、加藤惠分包和包含她的七人选人背景合集。\n\nA sakura bouquet that blooms on reload, Japanese voice lines, custom ability effects and a solo hero select scene. Tomoya still appears in combat. Disable older Graves replacements first.\n\n非官方玩家作品。日语语音剪辑自《FANTASIA Re:Build》等角色录音。模型和贴图制作使用 AI 辅助，选人背景底图由 AI 生成。",
+  "images": [
+    "../media/cover.jpg"
+  ],
+  "homepageUrl": "https://shin09-git.github.io/graves-megumi-sakura/",
+  "release": {
+    "id": "v012-jp-solo",
+    "contentRevision": "1b9bc0896cd6d8d3a51dd507b42580a37c07a0848e338cd17db75b5202bea62f",
+    "version": "v012",
+    "publishedAt": "2026-12-30T06:03:14Z",
+    "changelog": "修正起跳时的裙摆。整合日语语音 v002、樱坂选人背景及单人选人动画。",
+    "artifacts": [
+      {
+        "id": "jp-solo",
+        "filename": "Graves_Megumi_v012_Full_JP_Solo.zip",
+        "format": "zip",
+        "size": 69067812,
+        "hashes": {
+          "sha256": "1b9bc0896cd6d8d3a51dd507b42580a37c07a0848e338cd17db75b5202bea62f"
+        },
+        "download": {
+          "url": "../files/Graves_Megumi_v012_Full_JP_Solo.zip"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "manual"
+    }
+  }
+}
